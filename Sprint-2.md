@@ -1,1 +1,4 @@
-# Sprint 2
+# Spring Planing
+# Daily
+# Spring Review
+# Retrospective

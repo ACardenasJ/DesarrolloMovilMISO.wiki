@@ -1,6 +1,6 @@
 | Numero | Epica | Identificador | Nombre HU | Descripción | Responsable | Revisión | PHU |
 | ------------- | ------------- | --------- | ------------ | ----------- | ---------- | ----------- | --------- |
-| 1 | Artista  | HU-01 | Crear Artista | | | | |
+| 1 | Artista  | HU-01 | Crear Artista | Yo como usuario invitado quiero poder crear un artista nuevo para poder ver la lista de estos con el fin de ver la información de los LP en los que participa. | | | |
 | 2 | Albumes  | HU-02 | Crear Álbum | | | | |
 | 3 | Coleccionista  | HU-03 | Crear Coleccionista | | | | |
 | 4 | Consultas  | HU-04 | Consultar catalogo de Álbumes| | | | |

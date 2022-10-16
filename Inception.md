@@ -14,4 +14,4 @@
   Link Video
 
 ## Backlog del Producto
-  [Listado de Historias de Usuario]
+  [Listado de Historias de Usuario](Listado-de-Historias-de-Usuario-para-la-aplicación-de-Vinilos)

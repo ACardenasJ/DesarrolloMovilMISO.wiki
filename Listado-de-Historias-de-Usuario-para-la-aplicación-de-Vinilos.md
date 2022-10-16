@@ -1,10 +1,11 @@
 | Numero | Epica | Identificador | Nombre HU | Descripción | Responsable | Revisión | PHU |
 | ------------- | ------------- | --------- | ------------ | ----------- | ---------- | ----------- | --------- |
-| 1 | Artista  | HU-01 | | | | | |
-| 2 | Albumes  | HU-02 | | | | | |
-| 3 | Coleccionista  | HU-03 | | | | | |
-| 4 | Consultas  | HU-04 | | | | | |
-| 5 | Consultas  | HU-05 | | | | | |
-| 6 | Consultas  | HU-06 | | | | | |
-| 7 | Consultas  | HU-07 | | | | | |
-| 8 | Consultas  | HU-08 | | | | | |
+| 1 | Artista  | HU-01 | Crear Artista | | | | |
+| 2 | Albumes  | HU-02 | Crear Álbum | | | | |
+| 3 | Coleccionista  | HU-03 | Crear Coleccionista | | | | |
+| 4 | Consultas  | HU-04 | Consultar catalogo de Álbumes| | | | |
+| 5 | Consultas  | HU-05 | Consultar la información detallada de un Álbum | | | | |
+| 6 | Consultas  | HU-06 | Consultar el listado de Artistas| | | | |
+| 7 | Consultas  | HU-07 | Consultar la información detallada de un Artista| | | | |
+| 8 | Consultas  | HU-08 | Consultar la información detallada de un Coleccionista | | | | |
+| 9 | Consultas  | HU-09 | Consultar el listado de Coleccionistas | | | | |

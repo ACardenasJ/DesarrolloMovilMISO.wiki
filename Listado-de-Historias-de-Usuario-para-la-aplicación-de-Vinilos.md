@@ -4,7 +4,9 @@
 | 2 | Albumes  | HU-02 | Crear Álbum | Como coleccionista quiero agregar un álbum al listado Para poder mantener la información de mi musica actualizada | Juan David Portilla| | |
 | 3 | Coleccionista  | HU-03 | Crear Coleccionista | Yo como usuario invitado quiero poder crear un nuevo coleccionista para poder tener la posibilidad de agregar álbumes a este y poder visualizar la lista de colecciones. | Juan David Portilla | | |
 | 4 | Consultas  | HU-04 | Consultar catalogo de Álbumes| Como usuario visitante quiero navegar al catalogo de los álbumes para escoger los que mas me interesan| Andres Cardenas| | |
-| 5 | Consultas  | HU-05 | Consultar la información detallada de un Álbum | | | | |
+| 5 | Consultas  | HU-05 | Consultar la información detallada de un Álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el
+
+ | Andres Cardenas | | |
 | 6 | Consultas  | HU-06 | Consultar el listado de Artistas| | | | |
 | 7 | Consultas  | HU-07 | Consultar la información detallada de un Artista| | | | |
 | 8 | Consultas  | HU-08 | Consultar la información detallada de un Coleccionista | | | | |

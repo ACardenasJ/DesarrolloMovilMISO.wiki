@@ -1,4 +1,4 @@
-# Integrantes
+## Integrantes
 
 | Nombres  | Apellidos | Correo |
 | ------------- | ------------- | --------- |
@@ -7,5 +7,5 @@
 | Juan Sebastian  | Sánchez López  | js.sanchezl12@uniandes.edu.co |
 | Vladimir Alexander  | Yirsa Aperador  | v.yirsa@uniandes.edu.co |
 
-# Contrato y Acuerdos de Equipo
+## Contrato y Acuerdos de Equipo
   En este link se encuentra el contrato de Equipo.

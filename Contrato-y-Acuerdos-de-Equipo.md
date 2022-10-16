@@ -1,1 +1,0 @@
-En este espacio se puede encontrar el documento de Contrato y acuerdos de equipo

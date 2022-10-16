@@ -1,4 +1,4 @@
-# Objetivos
+# Integrantes
 # Alcance
 # Riesgos
 # Backlog

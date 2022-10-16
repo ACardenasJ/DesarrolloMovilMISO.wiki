@@ -6,6 +6,6 @@
 | 4 | Consultas  | HU-04 | Consultar catalogo de Álbumes| Como usuario visitante quiero navegar al catalogo de los álbumes para escoger los que mas me interesan| Andres Cardenas| | |
 | 5 | Consultas  | HU-05 | Consultar la información detallada de un Álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él| Andres Cardenas | | |
 | 6 | Consultas  | HU-06 | Consultar el listado de Artistas| Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan. | Alexander Yirsa | | |
-| 7 | Consultas  | HU-07 | Consultar la información detallada de un Artista| | | | |
+| 7 | Consultas  | HU-07 | Consultar la información detallada de un Artista| Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. | Alexander Yirsa | | |
 | 8 | Consultas  | HU-08 | Consultar la información detallada de un Coleccionista | | | | |
 | 9 | Consultas  | HU-09 | Consultar el listado de Coleccionistas | | | | |

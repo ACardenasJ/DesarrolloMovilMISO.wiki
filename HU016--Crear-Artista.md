@@ -1,4 +1,4 @@
-## HU005 - Consultar Listado de coleccionistas
+## HU016  Crear Artista
 ### Descripción
 Yo como usuario invitado quiero poder crear un artista nuevo para poder ver la lista de estos con el fin de ver la información de los LP en los que participa.
 

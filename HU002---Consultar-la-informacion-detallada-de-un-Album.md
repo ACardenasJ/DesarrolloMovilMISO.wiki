@@ -1,8 +1,13 @@
 ## 
-### Descripción
-Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el
+Descripción
+Yo como usuario visitante quiero ver el detalle de un álbum  para escoger el que mas interesa con el fin de ver informacíon detallada del album, esto debe suceder en condiciones normales de trabajo.
 
-### Criterios de aceptación
+Criterios de aceptación
+
+-     Dado que estoy visualizando un albun especifico debo poder ver  el nombre, el año y la fecha de lanzamiento, cada una de las canciones que contiene, el artista y la mayor cantidad de informacion que sea poaible.
+
+-     Dado que estoy visualizando un album especifico, debo poder filtrar por ver infromación basica de cada una de las canciones del album.
+
 
 
 ### Mockup

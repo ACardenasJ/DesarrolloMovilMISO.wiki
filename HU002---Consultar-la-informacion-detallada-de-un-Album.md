@@ -1,5 +1,5 @@
-## 
-Descripción:
+## HU002 - Consultar la informacion detallada de un Album
+### Descripción
 Yo como usuario visitante quiero ver el detalle de un álbum  para escoger el que mas interesa con el fin de ver informacíon detallada del album, esto debe suceder en condiciones normales de trabajo.
 
 Criterios de aceptación

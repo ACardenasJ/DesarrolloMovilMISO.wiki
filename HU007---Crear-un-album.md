@@ -1,6 +1,6 @@
 ## HU007 - Crear un album
 ### Descripción
-Como coleccionista quiero agregar un álbum al listado para poder visualizarlos cuando este navegando en la app.
+Como coleccionista quiero agregar un álbum al listado Para poder mantener la información de mi música actualizada.
 
 ### Criterios de aceptación
 - Dado que estoy creando un album, cuando de click en el botón crear, no debe dejar crear el album si el nombre se encuentra vacío

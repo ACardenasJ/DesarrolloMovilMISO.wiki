@@ -1,6 +1,6 @@
 ## HU016  Crear Artista
 ### Descripción
-Yo como usuario invitado quiero poder crear un artista nuevo para poder ver la lista de estos con el fin de ver la información de los LP en los que participa.
+Yo como usuario de la aplicación quiero poder crear un artista nuevo para poder acceder a la información de sus álbumes y canciones.
 
 ### Criterios de aceptación
 - Dado que estoy creando un artista, cuando de click en el botón crear, no debe dejar crear el álbum si el nombre se encuentra vacío.

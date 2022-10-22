@@ -1,6 +1,6 @@
 ## 
 ### Descripción
-Como usuario de la aplicación quiero ver el detalle de un artista para ampliar la información sobre él y sus éxitos.
+Como usuario de la aplicación quiero consultar el listado de coleccionistas para seleccionar el que más me interesa.
 
 ### Criterios de aceptación
 - Dado que estoy en la aplicación, cuando de click en la opción que me permite listar a los artistas y de click en uno de mi interés, entonces  debo poder visualizar la información de este con más detalle.

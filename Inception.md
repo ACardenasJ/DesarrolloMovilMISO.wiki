@@ -13,7 +13,7 @@
 ## Video definición contrato y acuerdos
   [Link Video](https://uniandes-my.sharepoint.com/personal/js_sanchezl12_uniandes_edu_co/_layouts/15/onedrive.aspx?ga=1&noAuthRedirect=1&id=%2Fpersonal%2Fjs%5Fsanchezl12%5Funiandes%5Fedu%5Fco%2FDocuments%2FCICLOS%2FCiclo%204%2FGrupo%20DT%2FIngesoft%20Moviles%2FSemana%201%2FVideos%2FMilistone1)
 
-## Video de refinamiento / daily
+## Video de refinamiento / Planing Pocker
 [Link video](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EXqIeiupxDtCsTI5iAkk2CUBsY8t4vS7X-XdCTr80hk4nA?e=s2um7T)
 
 ## Mock Interactivo

@@ -1,10 +1,10 @@
 ## HU003 - Consultar el listado de artistas
 ### Descripción
-Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan.
+Como usuario de la aplicación quiero ver el listado de artistas para escoger los que mas me interesan y conocer su información.
 
 ### Criterios de aceptación
-- Cuando este en la lista de artistas, quiero que cuando este bajando en la lista y esta sea muy larga, entonces se cargue progresivamente a medida que vaya bajando en la lista
-- Cuando este en la lista de artistas y quiera buscar un artista, quiero que me aparezca una barra donde pueda escribir en el teclado el nombre del artista que estoy buscando, y que esta lista se actualice a medida que yo voy buscando
+- Dado que me encuentro dentro de la aplicación en la opción que me permite ver la lista de artistas, entonces se debe cargar dicha información progresivamente a medida que vaya bajando en la lista.
+- Dado que me encuentro dentro de la aplicación, cuando de click en la opción que me permite ver la lista de artistas, entonces se debe poder ingresar información en un filtro para poder buscar un artista y que esta lista se actualice a medida que yo voy buscando.
 
 ### Mockup
 ![image](https://user-images.githubusercontent.com/98781436/196322859-174ebf0d-7c52-4be4-b2ad-a1861a1da05c.png)

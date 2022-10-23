@@ -18,6 +18,9 @@
 
 ## Mock Interactivo
  [Link a Mock Interactivo](https://marvelapp.com/prototype/18958c8j)
+Colores del mock:
+Rojo: #DE340B
+Naranja: #ED7710
 
 ## Backlog del Producto
   [Listado de Historias de Usuario](Listado-de-Historias-de-Usuario-para-la-aplicación-de-Vinilos)

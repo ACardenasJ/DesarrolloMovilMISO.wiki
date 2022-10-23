@@ -9,7 +9,7 @@ Criterios de aceptación
 - Dado que me encuentro en la lista de álbumes, cuando de click en uno de mi interés, entonces debo poder ver información básica de cada una de las canciones del álbum.
 
 ### Mockup
-![image](https://user-images.githubusercontent.com/98781436/196322650-507e467a-3f0d-4449-b377-12971e52a7f3.png)
+<img width="361" alt="image" src="https://user-images.githubusercontent.com/98781436/197414623-a230d6b0-8881-4a93-b28c-0fb7114a2896.png">
 
 
 

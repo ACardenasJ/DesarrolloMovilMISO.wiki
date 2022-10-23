@@ -12,7 +12,6 @@ Yo como usuario de la aplicación quiero poder crear un nuevo coleccionista para
 - Dado que me encuentro en la opción de creación de Coleccionista, cuando de click en el botón de crear y diligencie los campos con información duplicada, entonces me debe mostrar un mensaje de alerta que me diga que el coleccionista ya existe.
 
 ### Mockup
-![image](https://user-images.githubusercontent.com/98781436/196322237-f653e5a9-3212-4bb0-bf54-d13a928ac1f1.png)
-
+<img width="361" alt="image" src="https://user-images.githubusercontent.com/98781436/197416434-47b37134-8203-48d4-b626-d967571f024d.png">
 
 

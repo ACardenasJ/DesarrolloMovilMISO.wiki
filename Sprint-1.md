@@ -1,5 +1,6 @@
 ## Spring Planing
-[Planing](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EdpkD8kz0j9CsFmkZolDZMkBv8YAM_ICww9z318LDgQk6g?e=aHDMW5)
+- [Video del Planing](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EdpkD8kz0j9CsFmkZolDZMkBv8YAM_ICww9z318LDgQk6g?e=aHDMW5)
 ## Daily
 ## Spring Review
 ## Retrospective de la fase de Inception
+- [Video de Retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EcUYd5AErVhAleC_oCGtqVEBCYKo8tf22XDumnm7Sj1cPA?e=ZwiIBl)

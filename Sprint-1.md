@@ -1,5 +1,5 @@
 ## Objetivo del Sprint:
-- Crear una aplicación móvil con el lenguaje de programación Kotlin que le permita a un usuario poder administrar sus vinilos musicales y para ello poder tener una opción que le permita crear artistas, coleccionistas y compositores.
+- Crear una aplicación móvil con el lenguaje de programación Kotlin que le permita a un usuario poder administrar sus vinilos musicales y para ello poder tener una opción que le permita crear artistas, álbumes y coleccionistas.
 ## Spring Planing
 - [Video del Planing](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EdpkD8kz0j9CsFmkZolDZMkBv8YAM_ICww9z318LDgQk6g?e=aHDMW5)
 ## Daily

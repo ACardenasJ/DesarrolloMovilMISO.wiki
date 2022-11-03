@@ -4,7 +4,7 @@
 - [Video del Planing](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EdpkD8kz0j9CsFmkZolDZMkBv8YAM_ICww9z318LDgQk6g?e=aHDMW5)
 ## Daily
 - [Primer Daily](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%203/Daily1%20sprint%201%20.mp4?csf=1&web=1&e=PDlSl4)
-- Segundo Daily
+- [Segundo Daily](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ERf7o1AJ5oVKvJ6RmTjwE6gBYGhfmTU79W9nrPn2oeDv2A?e=7scGCp)
 - Tercer Daily
 - Cuarto Daily
 ## Spring Review

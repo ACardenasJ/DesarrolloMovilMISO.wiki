@@ -13,3 +13,4 @@
 - [Link al Miro](https://miro.com/welcomeonboard/enZHaTJ5Y0pKalJYRmhiMExCNUcwVUFwcEdyZDE5STY2WjRmOHlUMk81NjcyN1BZV0hVOWNnVlIyRXFJdXZDTXwzNDU4NzY0NTMzMTM1NTI5MTgwfDI=?share_link_id=662275427647)
 ## Artefactos
 - [Plan de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/js_sanchezl12_uniandes_edu_co/EYwIn_Nha59BuQeJlO6BsAMB9fFJWjrY7jXdHbU4O4M7oQ?e=e2aaEm)
+- [Arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/js_sanchezl12_uniandes_edu_co/EZXY7I2XxFVIqY8LSoyfWTEBYdPcHM96eHX1sTzPE9Y2KA?e=Qeecsn)

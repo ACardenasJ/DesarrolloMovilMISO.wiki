@@ -6,7 +6,7 @@
 - [Primer Daily](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%203/Daily1%20sprint%201%20.mp4?csf=1&web=1&e=PDlSl4)
 - [Segundo Daily](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ERf7o1AJ5oVKvJ6RmTjwE6gBYGhfmTU79W9nrPn2oeDv2A?e=7scGCp)
 - [Tercer Daily](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%203/Daily%203%20Sprint%201.mp4?csf=1&web=1&e=SsFJYI)
-- Cuarto Daily
+- [Cuarto Daily](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%203/Daily%204%20Sprint%201.mp4?csf=1&web=1&e=WJAgQQ)
 ## Spring Review
 ## Retrospective de la fase de Inception
 - [Video de Retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EcUYd5AErVhAleC_oCGtqVEBCYKo8tf22XDumnm7Sj1cPA?e=ZwiIBl)

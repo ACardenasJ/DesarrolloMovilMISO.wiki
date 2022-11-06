@@ -14,3 +14,4 @@
 ## Artefactos
 - [Plan de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/js_sanchezl12_uniandes_edu_co/EYwIn_Nha59BuQeJlO6BsAMB9fFJWjrY7jXdHbU4O4M7oQ?e=e2aaEm)
 - [Arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/js_sanchezl12_uniandes_edu_co/EZXY7I2XxFVIqY8LSoyfWTEBYdPcHM96eHX1sTzPE9Y2KA?e=Qeecsn)
+- [Resultado de las Pruebas Manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/js_sanchezl12_uniandes_edu_co/EccBvFSB3PBDnWXR3_YZx5MBuhtZvK1oQZ6q7JLAH2NPwA?e=A8rU0F)

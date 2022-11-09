@@ -1,4 +1,18 @@
-# Spring Planing
-# Daily
-# Spring Review
-# Retrospective
+## Objetivo del Sprint:
+- Crear una aplicación móvil con el lenguaje de programación Kotlin que le permita a un usuario poder administrar sus vinilos musicales y para ello poder tener una opción que le permita consultar los artistas, el catálogo de álbumes y la lista de coleccionistas.
+## Spring Planing
+- [Video del Planing](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ESQj5oTD_3lPpoDJJZvO4EYBG10hH0kxoGm2GWlz7hyU5Q?e=b27GJD)
+## Daily
+- [Primer Daily](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ESQj5oTD_3lPpoDJJZvO4EYBG10hH0kxoGm2GWlz7hyU5Q?e=b27GJD)
+- Segundo Daily
+- Tercer Daily
+- Cuarto Daily
+## Spring Review
+## Retrospective del primer Sprint
+- [Video de Retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EYmVhfV71kZJt4nBuWWQWIcBWy2JJnAZdUeZPHRxR4MejA?e=fUdRXY)
+- [Link al Miro](https://miro.com/app/board/uXjVPF46gi8=/?share_link_id=791311164350)
+## Artefactos
+- Plan de pruebas
+- [Arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/js_sanchezl12_uniandes_edu_co/EZXY7I2XxFVIqY8LSoyfWTEBYdPcHM96eHX1sTzPE9Y2KA?e=Qeecsn)
+- Resultado de las Pruebas Manuales
+## APK

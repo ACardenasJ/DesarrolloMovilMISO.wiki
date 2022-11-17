@@ -2,6 +2,7 @@
 - Crear una aplicación móvil con el lenguaje de programación Kotlin que le permita a un usuario poder administrar sus vinilos musicales y para ello poder tener una opción que le permita consultar los artistas, el catálogo de álbumes y la lista de coleccionistas.
 ## Spring Planing
 - [Video del Planing](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ESQj5oTD_3lPpoDJJZvO4EYBG10hH0kxoGm2GWlz7hyU5Q?e=b27GJD)
+- [Reunión de equipo Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EYkI_AWuo-lAtv0nhCWQktQBjkZQwt39QWq_v7HM_aJNrA?e=5ewqcB)
 ## Daily
 - [Primer Daily](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ESQj5oTD_3lPpoDJJZvO4EYBG10hH0kxoGm2GWlz7hyU5Q?e=b27GJD)
 - [Segundo Daily](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ETNkxfBLmrtNriXKtN_h_J8BwG_HypdGSrhz6kyERltT_Q?e=FCO3XJ)

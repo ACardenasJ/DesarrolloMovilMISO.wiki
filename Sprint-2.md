@@ -6,7 +6,7 @@
 ## Daily
 - [Primer Daily](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ESQj5oTD_3lPpoDJJZvO4EYBG10hH0kxoGm2GWlz7hyU5Q?e=b27GJD)
 - [Segundo Daily](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ETNkxfBLmrtNriXKtN_h_J8BwG_HypdGSrhz6kyERltT_Q?e=FCO3XJ)
-- Tercer Daily
+- [Tercer Daily](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%206/Daily%20sprint%202.mp4?csf=1&web=1&e=8u2xLL)
 - Cuarto Daily
 ## Spring Review
 ## Retrospective del primer Sprint

@@ -21,6 +21,7 @@
 ### Resultado de las Pruebas Automatizadas
 - [Video Monkey I](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EQI3yC9n8QtNmHhPiv8G_dMBqNMWkWSY9O7aTfx6Qpnnng?e=vTFM94)
 - [Video Monkey II](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ER4z4UjpiJdOozB1zOJExScBx0WBCETB57kvukigvZgkGg?e=a5JMhJ)
+- [Video de Pruebas Automatizadas](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ETluAVX0OHhErbyWunj62IYBlzfXg4zZGkZK2Rka_VTCcA?e=3BfeIe)
 
 ## Perfilamiento de la App
 - [Documento Perfilamiento de App]()

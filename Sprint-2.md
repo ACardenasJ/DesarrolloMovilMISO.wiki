@@ -13,7 +13,7 @@
 - [Video de Retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EYmVhfV71kZJt4nBuWWQWIcBWy2JJnAZdUeZPHRxR4MejA?e=fUdRXY)
 - [Link al Miro](https://miro.com/app/board/uXjVPF46gi8=/?share_link_id=791311164350)
 ## Artefactos
-- Plan de pruebas
+- [Plan de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/EUAg_A4cf8hGnzSwEe-ngw0B2U2bNkOdvILTERDHOL7L_w?e=8Tucjw)
 - [Arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/js_sanchezl12_uniandes_edu_co/EZXY7I2XxFVIqY8LSoyfWTEBYdPcHM96eHX1sTzPE9Y2KA?e=Qeecsn)
 - Resultado de las Pruebas Manuales
 ## APK

@@ -16,8 +16,9 @@
 - [Plan de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/EUAg_A4cf8hGnzSwEe-ngw0B2U2bNkOdvILTERDHOL7L_w?e=8Tucjw)
 - [Arquitectura](https://uniandes-my.sharepoint.com/:b:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%206/Arquitectura%20sprint%202.pdf?csf=1&web=1&e=oQAO2S)
 - Resultado de las Pruebas Manuales
+- [Calculo de velocidad del sprint](https://uniandes-my.sharepoint.com/:b:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%206/CalculoVelocidad%20.pdf?csf=1&web=1&e=tM86Og)
 ### Resultado de las Pruebas Automatizadas
 - [Video Monkey I](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EQI3yC9n8QtNmHhPiv8G_dMBqNMWkWSY9O7aTfx6Qpnnng?e=vTFM94)
-- Video Monkey II
-- [Calculo de velocidad del sprint](https://uniandes-my.sharepoint.com/:b:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%206/CalculoVelocidad%20.pdf?csf=1&web=1&e=tM86Og)
+- [Video Monkey II](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ER4z4UjpiJdOozB1zOJExScBx0WBCETB57kvukigvZgkGg?e=a5JMhJ)
+
 ## APK

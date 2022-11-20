@@ -14,6 +14,6 @@
 - [Link al Miro](https://miro.com/app/board/uXjVPF46gi8=/?share_link_id=791311164350)
 ## Artefactos
 - [Plan de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/EUAg_A4cf8hGnzSwEe-ngw0B2U2bNkOdvILTERDHOL7L_w?e=8Tucjw)
-- [Arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/js_sanchezl12_uniandes_edu_co/EZXY7I2XxFVIqY8LSoyfWTEBYdPcHM96eHX1sTzPE9Y2KA?e=Qeecsn)
+- [Arquitectura](https://uniandes-my.sharepoint.com/:b:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%206/Arquitectura%20sprint%202.pdf?csf=1&web=1&e=oQAO2S)
 - Resultado de las Pruebas Manuales
 ## APK

@@ -23,7 +23,7 @@
 - [Video Monkey II](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ER4z4UjpiJdOozB1zOJExScBx0WBCETB57kvukigvZgkGg?e=a5JMhJ)
 
 ## Perfilamiento de la App
-- [Documento Perfilamiento de App]
+- [Documento Perfilamiento de App]()
 - [Archivos y videos referentes a la revision de perfilamiento](https://uniandes-my.sharepoint.com/:f:/g/personal/js_sanchezl12_uniandes_edu_co/EjXJB5xq0ktJkotn3sEIyg0B7KxnjMW-WC3vCaQXgbS-ag?e=mGvr4F)
 
 ## APK

@@ -16,6 +16,6 @@
 - [Plan de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/EUAg_A4cf8hGnzSwEe-ngw0B2U2bNkOdvILTERDHOL7L_w?e=8Tucjw)
 - [Arquitectura](https://uniandes-my.sharepoint.com/:b:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%206/Arquitectura%20sprint%202.pdf?csf=1&web=1&e=oQAO2S)
 - Resultado de las Pruebas Manuales
-# Resultado de las Pruebas Automatizadas
+### Resultado de las Pruebas Automatizadas
 - [Calculo de velocidad del sprint](https://uniandes-my.sharepoint.com/:b:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%206/CalculoVelocidad%20.pdf?csf=1&web=1&e=tM86Og)
 ## APK

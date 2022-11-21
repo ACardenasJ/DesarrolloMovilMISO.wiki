@@ -13,7 +13,7 @@
 - [Video de Retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EYmVhfV71kZJt4nBuWWQWIcBWy2JJnAZdUeZPHRxR4MejA?e=fUdRXY)
 - [Link al Miro](https://miro.com/app/board/uXjVPF46gi8=/?share_link_id=791311164350)
 ## Artefactos
-- [Plan de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/EUAg_A4cf8hGnzSwEe-ngw0B2U2bNkOdvILTERDHOL7L_w?e=8Tucjw)
+- [Plan de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/EX_oFffHq8NEqiOzcKfzq-IBHJ19iVkO304WJufeyDfk1A?e=R1bAXC)
 - [Arquitectura](https://uniandes-my.sharepoint.com/:b:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%206/Arquitectura%20sprint%202.pdf?csf=1&web=1&e=oQAO2S)
 - [Resultado de las Pruebas Manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/js_sanchezl12_uniandes_edu_co/EZE0O_XKxR5EhBsY2nMLqYIBNWTARx_7z8NhPmm_9JuTWw?e=g9ID3G)
 - [Calculo de velocidad del sprint](https://uniandes-my.sharepoint.com/:b:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%204/Grupo%20DT/Ingesoft%20Moviles/Semana%206/CalculoVelocidad%20.pdf?csf=1&web=1&e=tM86Og)

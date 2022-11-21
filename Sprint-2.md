@@ -28,6 +28,6 @@
 - [Archivos y videos referentes a la revision de perfilamiento](https://uniandes-my.sharepoint.com/:f:/g/personal/js_sanchezl12_uniandes_edu_co/EjXJB5xq0ktJkotn3sEIyg0B7KxnjMW-WC3vCaQXgbS-ag?e=mGvr4F)
 
 ## Micro-Optimizaciones
-- [Documento Micro-Optimizaciones]()
+- [Documento Micro-Optimizaciones](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/ER6DBak0wmtEtMF5H2q7cp4ByhNH6VsSWHdQzPnC5xMwMA?e=8KpPM2)
 
 ## [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/js_sanchezl12_uniandes_edu_co/EchsMp03fXVEhN2DPBT05aIBg9WttmUQjNdreFRAU6eHJg?e=5e25zZ)

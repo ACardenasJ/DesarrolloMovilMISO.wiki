@@ -26,6 +26,7 @@
 ## Perfilamiento de la App
 - [Documento Perfilamiento de App](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/EZAykl-f9zxHi34PBL7rOBMBg83TfFeEHLtA3hITVU1jnQ)
 - [Archivos y videos referentes a la revision de perfilamiento](https://uniandes-my.sharepoint.com/:f:/g/personal/js_sanchezl12_uniandes_edu_co/EjXJB5xq0ktJkotn3sEIyg0B7KxnjMW-WC3vCaQXgbS-ag?e=mGvr4F)
+- [Videos de 3 Dispositivos](https://uniandes-my.sharepoint.com/:f:/g/personal/js_sanchezl12_uniandes_edu_co/Eu7JVmr_ob5HtQnW702dnCMB4Io_dFge2zVAPPKW1gyGTQ?e=V88vo9)
 
 ## Micro-Optimizaciones
 - [Documento Micro-Optimizaciones](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/ER6DBak0wmtEtMF5H2q7cp4ByhNH6VsSWHdQzPnC5xMwMA?e=8KpPM2)

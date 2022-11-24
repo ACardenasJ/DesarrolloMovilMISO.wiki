@@ -1,8 +1,7 @@
 ## Objetivo del Sprint:
 - Crear una aplicación móvil con el lenguaje de programación Kotlin que le permita a un usuario poder administrar sus vinilos musicales y para ello poder tener una opción que le permita crear, consultar y detallar los artistas, crear, listar y consultar el catálogo de álbumes, crear coleccionistas, listarlos y revisar el detalle.
 ## Spring Planing
-- Video del Planing
-- Reunión de equipo Semana 7
+- [Reunión de equipo Semana 7 - Planing](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EcWXbCjo0oxCq3c0vpERjV4B1hjuFr2eT8Ce_g_sdWmVfA?e=DiWQPx)
 ## Daily
 - Primer Daily
 - Segundo Daily
@@ -10,7 +9,7 @@
 - Cuarto Daily
 
 ## Retrospective del segundo Sprint
-- Video de Retrospectiva
+- [Video de Retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EQ28NRGrU3JNscY5T9mMVXwB7zhu8DhdljVGFCVampoQAQ?e=l0TjbW)
 - [Link al Miro](https://miro.com/app/board/uXjVPF46gi8=/?share_link_id=354602498669)
 ## Artefactos
 - Plan de pruebas

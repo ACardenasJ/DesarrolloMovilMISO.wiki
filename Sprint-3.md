@@ -11,7 +11,7 @@
 
 ## Retrospective del segundo Sprint
 - Video de Retrospectiva
-- Link al Miro
+- [Link al Miro](https://miro.com/app/board/uXjVPF46gi8=/?share_link_id=354602498669)
 ## Artefactos
 - Plan de pruebas
 - Arquitectura

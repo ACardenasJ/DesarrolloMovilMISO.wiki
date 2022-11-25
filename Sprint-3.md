@@ -3,7 +3,7 @@
 ## Spring Planing
 - [Reunión de equipo Semana 7 - Planing](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EcWXbCjo0oxCq3c0vpERjV4B1hjuFr2eT8Ce_g_sdWmVfA?e=DiWQPx)
 ## Daily
-- Primer Daily
+- [Primer Daily](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ET7oOTAOMOhDjU_P5MyGYrwBoz22jz1gFB-bNCb5MpGrKw?e=P2AbYl)
 - Segundo Daily
 - Tercer Daily
 - Cuarto Daily

@@ -12,7 +12,7 @@
 - [Video de Retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EQ28NRGrU3JNscY5T9mMVXwB7zhu8DhdljVGFCVampoQAQ?e=l0TjbW)
 - [Link al Miro](https://miro.com/app/board/uXjVPF46gi8=/?share_link_id=354602498669)
 ## Artefactos
-- [Plan de pruebas](Plan_de_Pruebas_Sprint_3.pdf)
+- [Plan de pruebas](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Plan_de_Pruebas_Sprint_3.pdf)
 - Arquitectura
 - Resultado de las Pruebas Manuales
 - Calculo de velocidad del sprint

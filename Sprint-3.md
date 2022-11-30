@@ -14,7 +14,7 @@
 ## Artefactos
 - [Plan de pruebas](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Plan_de_Pruebas_Sprint_3.pdf)
 - Arquitectura
-- Resultado de las Pruebas Manuales
+- [Resultado de las Pruebas Manuales](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Resultados%20Pruebas%20Sprint%203.xlsx)
 - Calculo de velocidad del sprint
 - Reflexión de la velocidad del sprint 2
 ### Resultado de las Pruebas Automatizadas

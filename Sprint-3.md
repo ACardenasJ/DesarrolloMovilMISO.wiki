@@ -18,7 +18,7 @@
 - Calculo de velocidad del sprint
 - Reflexión de la velocidad del sprint 2
 ### Resultado de las Pruebas Automatizadas
-- Video Monkey I
+- [Video Monkey I](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/Ecwz5_gjRWhLmTvWv7Vcgi8BJIco6ndqhMjs1VD85cxvwQ?e=NeOXPA)
 - Video Monkey II
 - Video de Pruebas Automatizadas
 

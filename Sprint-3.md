@@ -16,7 +16,7 @@
 - Arquitectura
 - [Resultado de las Pruebas Manuales](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Resultados%20Pruebas%20Sprint%203.xlsx)
 - Calculo de velocidad del sprint
-- Reflexión de la velocidad del sprint 2
+- Reflexión de la velocidad del sprint 3
 ### Resultado de las Pruebas Automatizadas
 - [Video Monkey I](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/Ecwz5_gjRWhLmTvWv7Vcgi8BJIco6ndqhMjs1VD85cxvwQ?e=NeOXPA)
 - [Video Monkey II](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/Ee-nBKwN7xBDrOYM4m6cTLcBqMiHItF1PV08AVaVtWbagQ?e=yrwBeY)

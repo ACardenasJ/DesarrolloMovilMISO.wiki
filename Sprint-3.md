@@ -13,10 +13,10 @@
 - [Link al Miro](https://miro.com/app/board/uXjVPF46gi8=/?share_link_id=354602498669)
 ## Artefactos
 - [Plan de pruebas](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Plan_de_Pruebas_Sprint_3.pdf)
-- Arquitectura
+- [Arquitectura](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Arquitectura%20ultimo%20sprint.pdf)
 - [Resultado de las Pruebas Manuales](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Resultados%20Pruebas%20Sprint%203.xlsx)
-- Calculo de velocidad del sprint
-- Reflexión de la velocidad del sprint 3
+- [Calculo de velocidad del sprint](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/CalculoVelocidad%20.xlsx)
+- [Reflexión de la velocidad del sprint 3](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Reflexion%20de%20la%20velocidad%20sprint%20final.pdf)
 ### Resultado de las Pruebas Automatizadas
 - [Video Monkey I](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/Ecwz5_gjRWhLmTvWv7Vcgi8BJIco6ndqhMjs1VD85cxvwQ?e=NeOXPA)
 - [Video Monkey II](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/Ee-nBKwN7xBDrOYM4m6cTLcBqMiHItF1PV08AVaVtWbagQ?e=yrwBeY)
@@ -29,6 +29,6 @@
 - Videos de 3 Dispositivos
 
 ## Micro-Optimizaciones
-- Documento Micro-Optimizaciones
+- [Documento Micro-Optimizaciones](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Documento%20de%20Micro-Optimizaciones.pdf)
 
 ## APK

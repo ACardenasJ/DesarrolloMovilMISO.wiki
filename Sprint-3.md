@@ -23,6 +23,7 @@
 - Video de Pruebas Automatizadas
 
 ## Perfilamiento de la App
+- [Informe de Accesibilidad I](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Ana%CC%81lisis%20de%20Accesibilidad.pdf)
 - Documento Perfilamiento de App
 - Archivos y videos referentes a la revision de perfilamiento
 - Videos de 3 Dispositivos

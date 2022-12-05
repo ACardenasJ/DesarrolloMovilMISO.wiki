@@ -27,7 +27,7 @@
 - [Informe de análisis de accesibilidad luego de corrección de observaciones](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Segundo%20Ana%CC%81lisis%20de%20accesibilidad%20luego%20de%20correccio%CC%81n%20a%20sugerencias.pdf)
 - Documento Perfilamiento de App
 - [Archivos y videos referentes a la revision de perfilamiento](https://uniandes-my.sharepoint.com/:f:/g/personal/js_sanchezl12_uniandes_edu_co/EtLt1sH3F-JBkRaoqf837QUBQ9rxHWsC83MoGB1KRjVtJA?e=dzOEev)
-- Videos de 3 Dispositivos
+- [Videos de 3 Dispositivos](https://uniandes-my.sharepoint.com/:f:/g/personal/js_sanchezl12_uniandes_edu_co/EtLt1sH3F-JBkRaoqf837QUBQ9rxHWsC83MoGB1KRjVtJA?e=dzOEev)
 
 ## Micro-Optimizaciones
 - [Documento Micro-Optimizaciones](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Documento%20de%20Micro-Optimizaciones.pdf)

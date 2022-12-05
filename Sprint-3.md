@@ -6,7 +6,7 @@
 - [Primer Daily](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ET7oOTAOMOhDjU_P5MyGYrwBoz22jz1gFB-bNCb5MpGrKw?e=P2AbYl)
 - [Segundo Daily](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EQBUT82CsolHuvb51FRKWIUByXJA9tsjYzazUwlr4-SoAw?e=FjKSus)
 - [Tercer Daily](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EctOoEnecsRKphuPHqPGRUgBgEUwEFbeT4syiNjm_6dW0w?e=nj5szA)
-- Cuarto Daily
+- [Cuarto Daily](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EblQlcE3kQlFnM_i-av2xRgB9AqIcTRveC1dl-tjDZv9Nw?e=kMEqDc)
 
 ## Retrospective del segundo Sprint
 - [Video de Retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EQ28NRGrU3JNscY5T9mMVXwB7zhu8DhdljVGFCVampoQAQ?e=l0TjbW)

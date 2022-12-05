@@ -13,7 +13,7 @@
 - [Link al Miro](https://miro.com/app/board/uXjVPF46gi8=/?share_link_id=354602498669)
 ## Artefactos
 - [Plan de pruebas](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Plan_de_Pruebas_Sprint_3.pdf)
-- [Arquitectura](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Arquitectura%20ultimo%20sprint.pdf)
+- [Arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/js_sanchezl12_uniandes_edu_co/ES-QY6BLWIdHqhE0o2kFl-oBOhfT4JDPAeexTs0tXMAbTg?e=5pbqzW)
 - [Resultado de las Pruebas Manuales](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Resultados%20Pruebas%20Sprint%203.xlsx)
 - [Calculo de velocidad del sprint](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/CalculoVelocidad%20.xlsx)
 - [Reflexión de la velocidad del sprint 3](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Reflexion%20de%20la%20velocidad%20sprint%20final.pdf)

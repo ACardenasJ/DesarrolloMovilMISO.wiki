@@ -20,7 +20,7 @@
 ### Resultado de las Pruebas Automatizadas
 - [Video Monkey I](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/Ecwz5_gjRWhLmTvWv7Vcgi8BJIco6ndqhMjs1VD85cxvwQ?e=NeOXPA)
 - [Video Monkey II](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/Ee-nBKwN7xBDrOYM4m6cTLcBqMiHItF1PV08AVaVtWbagQ?e=yrwBeY)
-- Video de Pruebas Automatizadas
+- Video de Pruebas Automatizadas(https://uniandes-my.sharepoint.com/:f:/g/personal/js_sanchezl12_uniandes_edu_co/EuLo-10UpHJEr21IRNNYkEcB2RsB-H1QhqCygWDc-Kk31g?e=OdSy8P)
 
 ## Perfilamiento de la App
 - [Informe de Accesibilidad I](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Ana%CC%81lisis%20de%20Accesibilidad.pdf)

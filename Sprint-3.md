@@ -24,7 +24,7 @@
 
 ## Perfilamiento de la App
 - [Informe de Accesibilidad I](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Ana%CC%81lisis%20de%20Accesibilidad.pdf)
-- [Segundo Informe de análisis de accesibilidad luego de corrección de observaciones](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Segundo%20Ana%CC%81lisis%20de%20accesibilidad%20luego%20de%20correccio%CC%81n%20a%20sugerencias.pdf)
+- [Informe de análisis de accesibilidad luego de corrección de observaciones](https://github.com/ACardenasJ/DesarrolloMovilMISO/blob/main/Segundo%20Ana%CC%81lisis%20de%20accesibilidad%20luego%20de%20correccio%CC%81n%20a%20sugerencias.pdf)
 - Documento Perfilamiento de App
 - Archivos y videos referentes a la revision de perfilamiento
 - Videos de 3 Dispositivos
